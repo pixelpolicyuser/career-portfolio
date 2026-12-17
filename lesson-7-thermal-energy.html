@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which sample warms more? | Anthony R. Ball</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#152f42;font:17px/1.52 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:24px 5% 60px}nav,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}a{color:#066660}small,h2{font:bold 14px/1.5 system-ui;letter-spacing:.08em;text-transform:uppercase;color:#08645e}h1{font: bold clamp(34px,6vw,56px)/1.04 Georgia;margin:10px 0}header{margin:38px 0 22px}p{margin:9px 0 15px}section,details{background:white;border:1px solid #cedcd9;border-radius:12px;padding:clamp(14px,3vw,26px);margin:16px 0}h2{margin:0 0 12px}button,select,textarea{font:inherit;border:1px solid #7b999c;border-radius:6px;padding:9px;background:white;color:inherit;max-width:100%}button,summary,select{cursor:pointer}button,summary{font-weight:650}button.primary{background:#075f59;color:white}textarea{display:block;width:100%;margin:12px 0}label{display:block;margin:8px 0}input{accent-color:#076660;max-width:100%}input[type=range]{width:100%}table{width:100%;border-collapse:collapse;font-size:clamp(13px,2.8vw,16px)}td,th{padding:7px 3px;border-bottom:1px solid #d7e2df;text-align:right}th:first-child,td:first-child{text-align:left}.plot{background:#112e42;color:white;padding:16px;border-radius:9px;margin:16px 0}.bar{height:12px;background:#7adcc7;border-radius:2px;margin:4px 0 12px}.feedback{color:#075f59;font-weight:600}footer{font-size:14px}summary{color:#075f59}fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-weight:bold}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d58521}
+@media print{body{background:white;font-size:11pt}main{padding:0}button,nav{display:none}.plot{print-color-adjust:exact}section,details{break-inside:avoid}textarea{height:90px}}
+</style>
+<main><nav><a href="middle-school-science-teacher-and-tutor.html">← Teaching portfolio</a><button onclick="window.print()">Print activity</button></nav>
+<header><small>Anthony R. Ball · Grade 7 · 25 minutes</small><h1>Which sample warms more?</h1><p>Two samples of water start at 20 °C. Both absorb the same amount of energy. Does doubling the mass change the temperature rise?</p></header>
+<section><h2>01 / Predict</h2><fieldset><legend>Which sample will show a larger rise in temperature?</legend><label><input type="radio" name="prediction" value="0"> The 100 g sample</label><label><input type="radio" name="prediction" value="1"> The 200 g sample</label><label><input type="radio" name="prediction" value="2"> Both will warm equally</label></fieldset></section>
+<section><h2>02 / Investigate</h2><p>Run a trial, then change only the mass. Compare two rows with the same energy input. Try changing the energy next.</p>
+<div class="controls"><label>Water mass <select id="mass"><option>100</option><option>200</option><option>400</option></select> g</label><label>Energy absorbed <select id="energy"><option>4200</option><option>8400</option></select> J</label><button class="primary" onclick="run()">Run trial</button></div>
+<div class="plot" id="chart" aria-live="polite">Temperature rise · fixed scale 0 to 20 °C</div>
+<table><thead><tr><th>Mass (g)</th><th>Heat (J)</th><th>Final (°C)</th><th>Rise (°C)</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="note" role="status">Record each combination once.</p>
+<details><summary>How the model works</summary><p>This idealized simulation assumes all energy enters the water, with no heat loss or phase change. It uses a rounded classroom value of 4.2 joules per gram per °C. Temperature rise = energy ÷ (mass × 4.2). The bars show change, not final temperature.</p></details></section>
+<section><h2>03 / Explain</h2><label for="response">At ___ J, the 100 g sample warmed by ___ °C while the 200 g sample warmed by ___ °C. Explain what happened to the energy available per gram.</label><textarea rows="4" id="response" placeholder="Write here or explain aloud to a partner."></textarea>
+<div class="controls"><button class="primary" onclick="checkAnswer()">Check my prediction</button><button onclick="location.reload()">Start over</button></div>
+<p role="status" class="feedback" id="feedback"></p>
+<details><summary>Exit ticket · Try a new case</summary><p>At the same energy input, a 150 g water sample warms by 8 °C. Predict the rise for 300 g. Explain why equal energy does not mean equal temperature change.</p><details><summary>Compare after answering</summary>4 °C. Twice the mass shares the same energy, so each gram receives half as much.</details></details></section>
+<details><summary>Teacher guide · DESE rubric and assessment</summary>
+<p><b>Learning and language goals.</b> Isolate mass as a variable and use “while” to compare two temperature changes. Connect a larger rise to a larger increase in average particle kinetic energy.</p>
+<p><b>I-B-1 &amp; I-B-2 · Assessment.</b> Take a private prediction (3 min). In pairs, alternate operator and evidence reporter (12 min). Compare explanations (6 min), then collect an independent exit response (4 min). Score one point each for an accurate claim, numerical evidence with units and reasoning that links the two.</p>
+<p><b>II-A-3 &amp; II-B-3 · Inclusive and collaborative instruction.</b> Offer the data table alongside the graphic. Allow a home-language rehearsal, annotated drawing or oral explanation. Ask each partner to restate the other’s evidence before revising.</p>
+<p><b>I-C-2 · Adjustments to practice.</b> If a student compares trials with different energy inputs, cover the other rows and rerun both masses at 4,200 J. Contrast final temperature (30 °C vs. 25 °C) with rise (10 °C vs. 5 °C). For extension, find two different inputs that produce the same rise.</p>
+<p><b>IV-A-1 · Reflection prompt.</b> Which misconception persisted after the model? Compare initial predictions with exit explanations before choosing tomorrow’s example.</p>
+<p>These are planned teaching moves, not evaluation ratings or classroom results. <a href="https://www.doe.mass.edu/edeval/rubrics/teacher-rubric.pdf">Massachusetts classroom teacher rubric</a>.</p>
+</details><footer><a href="https://www.doe.mass.edu/stem/ste/g7-thermal-energy.pdf">MA 7.MS-PS3-4</a> · Partial alignment: mass, energy and temperature change. Material type and heat retention are held constant, not assessed.<p>Portfolio demonstration · No names needed. Responses stay on this page and clear on reset.</p></footer></main>
+<script>
+const el=id=>document.getElementById(id);
+function checkAnswer(){
+const pick=document.querySelector('input:checked');
+el('feedback').textContent=!pick?'Select a prediction first.':!ready()?'Run 100 g and 200 g trials with the same energy input first.':!el('response').value.trim()?'Explain your reasoning first. For an oral answer, type “oral”.':messages[pick.value]+' Compare your explanation with the evidence. Only the prediction is checked automatically.'}
+document.addEventListener('input',()=>el('feedback').textContent='');
+const trials=[],messages=['Yes. Less mass means more energy per gram.','Look at the rise column. The larger sample shares the energy among more particles.','The energy inputs match, but the energy per gram differs.'];
+function ready(){return trials.some(t=>t.m===100&&trials.some(b=>b.m===200&&b.e===t.e))}
+function run(){
+const m=+el('mass').value,e=+el('energy').value,d=e/(m*4.2);
+el('feedback').textContent='';
+if(trials.some(t=>t.m===m&&t.e===e)){el('note').textContent='Already recorded. Change one variable.';return}
+trials.push({m,e});el('rows').insertAdjacentHTML('beforeend','<tr><td>'+m+'</td><td>'+e+'</td><td>'+(20+d)+'</td><td>'+d+'</td></tr>');
+el('chart').insertAdjacentHTML('beforeend','<div>'+m+' g · '+e+' J → +'+d+' °C</div><div class="bar" style="width:'+d*5+'%"></div>');
+el('note').textContent=ready()?'You have a matched pair. Compare the rises.':'Try the other mass at the same energy.'}
+</script></html>

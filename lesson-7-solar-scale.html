@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Will Jupiter fit on campus? | Anthony R. Ball</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#152f42;font:17px/1.52 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:24px 5% 60px}nav,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}a{color:#066660}small,h2{font:bold 14px/1.5 system-ui;letter-spacing:.08em;text-transform:uppercase;color:#08645e}h1{font: bold clamp(34px,6vw,56px)/1.04 Georgia;margin:10px 0}header{margin:38px 0 22px}p{margin:9px 0 15px}section,details{background:white;border:1px solid #cedcd9;border-radius:12px;padding:clamp(14px,3vw,26px);margin:16px 0}h2{margin:0 0 12px}button,select,textarea{font:inherit;border:1px solid #7b999c;border-radius:6px;padding:9px;background:white;color:inherit;max-width:100%}button,summary,select{cursor:pointer}button,summary{font-weight:650}button.primary{background:#075f59;color:white}textarea{display:block;width:100%;margin:12px 0}label{display:block;margin:8px 0}input{accent-color:#076660;max-width:100%}input[type=range]{width:100%}table{width:100%;border-collapse:collapse;font-size:clamp(13px,2.8vw,16px)}td,th{padding:7px 3px;border-bottom:1px solid #d7e2df;text-align:right}th:first-child,td:first-child{text-align:left}.plot{background:#112e42;color:white;padding:16px;border-radius:9px;margin:16px 0}.bar{height:12px;background:#7adcc7;border-radius:2px;margin:4px 0 12px}.feedback{color:#075f59;font-weight:600}footer{font-size:14px}summary{color:#075f59}fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-weight:bold}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d58521}
+@media print{body{background:white;font-size:11pt}main{padding:0}button,nav{display:none}.plot{print-color-adjust:exact}section,details{break-inside:avoid}textarea{height:90px}}
+</style>
+<main><nav><a href="middle-school-science-teacher-and-tutor.html">← Teaching portfolio</a><button onclick="window.print()">Print activity</button></nav>
+<header><small>Anthony R. Ball · Grade 7 · 25 minutes</small><h1>Will Jupiter fit on campus?</h1><p>Imagine a scale model starting at the Sun on the school steps. You have 100 meters of space. If Earth is 10 millimeters across, can you fit Jupiter’s average distance from the Sun?</p></header>
+<section><h2>01 / Predict</h2><fieldset><legend>Where would Jupiter’s center fall at this scale?</legend><label><input type="radio" name="prediction" value="0"> Within 100 m</label><label><input type="radio" name="prediction" value="1"> Between 100 and 500 m</label><label><input type="radio" name="prediction" value="2"> Beyond 500 m</label></fieldset></section>
+<section><h2>02 / Investigate</h2><p>Change Earth’s model diameter. Watch the planet sizes and distances change together. Find the largest whole-millimeter Earth that keeps Jupiter’s center within 100 m.</p>
+<label for="size">Earth diameter: <strong id="value"></strong></label><input type="range" id="size" min="1" max="15" value="10" step="1">
+<div class="plot"><div>Distance from the Sun · 0 to 1,000 m</div><div id="bars"></div><div id="fit" aria-live="polite"></div></div>
+<table><thead><tr><th>Planet</th><th>Actual Ø<br>km</th><th>Mean orbit radius<br>million km</th><th>Model Ø<br>mm</th><th>From Sun<br>m</th></tr></thead><tbody id="rows"></tbody></table>
+<p>Ø means diameter. Each bar starts at the Sun. These are average distances, not the planets’ positions today.</p>
+<details><summary>Show the scale calculation</summary><p>Divide the model Earth diameter in mm by 12,756 km. Multiply every real length in km by that same ratio to get model mm. Divide by 1,000 for meters. Results are rounded only for display.</p></details></section>
+<section><h2>03 / Explain</h2><label for="response">At 10 mm, Jupiter is ___ m from the Sun. At ___ mm, it is ___ m away. Explain why you must resize the planets as well as the distances.</label><textarea rows="4" id="response" placeholder="Write here or explain aloud to a partner."></textarea>
+<div class="controls"><button class="primary" onclick="checkAnswer()">Check my prediction</button><button onclick="location.reload()">Start over</button></div>
+<p role="status" class="feedback" id="feedback"></p>
+<details><summary>Exit ticket · Try a new case</summary><p>A model places Earth 30 m from the Sun. If every model diameter doubles, what is Earth’s new distance? Would its real orbit change?</p><details><summary>Compare after answering</summary>60 m. The scale factor doubled for every length in the model. The actual orbit did not change.</details></details></section>
+<details><summary>Teacher guide · DESE rubric and assessment</summary>
+<p><b>Learning and language goals.</b> Use a constant ratio to model diameters and distances. Say “times as far” rather than confusing distance with diameter.</p>
+<p><b>I-B-1 &amp; I-B-2 · Assessment.</b> Take a private prediction (3 min). In pairs, alternate operator and evidence reporter (12 min). Compare explanations (6 min), then collect an independent exit response (4 min). Score one point each for an accurate claim, numerical evidence with units and reasoning that links the two.</p>
+<p><b>II-A-3 &amp; II-B-3 · Inclusive and collaborative instruction.</b> Offer the data table alongside the graphic. Allow a home-language rehearsal, annotated drawing or oral explanation. Ask each partner to restate the other’s evidence before revising.</p>
+<p><b>I-C-2 · Adjustments to practice.</b> At 10 mm, Jupiter is about 610.3 m away. At 1 mm it is 61.0 m away; at 2 mm it is 122.1 m away. If students shrink only the orbit, compare the two scale factors. Extend by asking what a poster with enlarged planets can and cannot represent.</p>
+<p><b>IV-A-1 · Reflection prompt.</b> Which misconception persisted after the model? Compare initial predictions with exit explanations before choosing tomorrow’s example.</p>
+<p>These are planned teaching moves, not evaluation ratings or classroom results. <a href="https://www.doe.mass.edu/edeval/rubrics/teacher-rubric.pdf">Massachusetts classroom teacher rubric</a>.</p>
+</details><footer><a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">NASA planetary data</a> · <a href="https://www.doe.mass.edu/frameworks/search/map.aspx?ST_CIS_CODE=7.RP.A.2">MA math 7.RP.A.2</a> · <a href="https://www.nextgenscience.org/pe/ms-ess1-3-earths-place-universe">National NGSS MS-ESS1-3</a> (not a Massachusetts Grade 7 science code).<p>Portfolio demonstration · No names needed. Responses stay on this page and clear on reset.</p></footer></main>
+<script>
+const el=id=>document.getElementById(id);
+function checkAnswer(){
+const pick=document.querySelector('input:checked');
+el('feedback').textContent=!pick?'Select a prediction first.':!ready()?'Adjust the scale until Jupiter fits within 100 m.':!el('response').value.trim()?'Explain your reasoning first. For an oral answer, type “oral”.':messages[pick.value]+' Compare your explanation with the evidence. Only the prediction is checked automatically.'}
+document.addEventListener('input',()=>el('feedback').textContent='');
+const planets=[['Earth',12756,149.6],['Mars',6792,228],['Jupiter',142984,778.5]],messages=['Check the distance in meters, not the diameter in millimeters.','Return to 10 mm and read the Jupiter row. Its distance exceeds 500 m.','Yes. At 10 mm, Jupiter lies more than six field lengths away on a 100 m field.'];
+let found=false;function ready(){return found}
+function draw(){let s=+el('size').value/12756;el('value').textContent=el('size').value+' mm';el('bars').innerHTML='';el('rows').innerHTML='';
+for(let [name,d,r] of planets){let m=r*1000*s;
+el('rows').insertAdjacentHTML('beforeend','<tr><td>'+name+'</td><td>'+d+'</td><td>'+r+'</td><td>'+(d*s).toFixed(2)+'</td><td>'+m.toFixed(1)+'</td></tr>');
+el('bars').insertAdjacentHTML('beforeend','<div>'+name+' · '+m.toFixed(1)+' m</div><div class="bar" style="width:'+m/10+'%"></div>');
+if(name==='Jupiter'){found=found||m<=100;el('fit').textContent=m<=100?'Fits within 100 m.':'Exceeds the space by '+(m-100).toFixed(1)+' m.'}}}
+el('size').oninput=draw;draw()
+</script></html>
